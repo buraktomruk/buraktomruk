@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Burak Tomruk, Senior Software Engineer, Munich">
-  <rect width="1200" height="260" rx="20" fill="#f8fafc"/>
-  <rect x="80" y="72" width="72" height="6" rx="3" fill="#2563eb"/>
-  <text x="80" y="150" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#0f172a">Burak Tomruk</text>
-  <text x="80" y="196" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#475569">Senior Software Engineer · Munich, Germany</text>
-  <text x="80" y="232" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" fill="#2563eb">buraktomruk.com</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Burak Tomruk, Senior Software Engineer in Munich">
+  <rect width="1200" height="280" rx="24" fill="#f8fafc"/>
+  <path d="M700 226 C 860 226, 870 60, 1040 60 L 1128 60" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <circle cx="700" cy="226" r="7" fill="#0e7490"/>
+  <circle cx="1130" cy="60" r="9" fill="none" stroke="#0e7490" stroke-width="3"/>
+  <text x="80" y="124" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#0f172a">Burak Tomruk</text>
+  <text x="80" y="168" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#334155">Senior Software Engineer · Munich</text>
+  <text x="80" y="208" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" fill="#0e7490">React · TypeScript · Next.js · Full-stack and AI products</text>
 </svg>

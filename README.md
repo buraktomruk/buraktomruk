@@ -1,69 +1,91 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Burak Tomruk, Senior Software Engineer, Munich" src="assets/banner-light.svg" width="100%">
+  <img alt="Burak Tomruk, Senior Software Engineer in Munich" src="assets/banner-light.svg" width="100%">
 </picture>
 
-# Burak Tomruk
+<p>
+  Senior Software Engineer in Munich. I build frontend-focused, full-stack products with React, TypeScript and Next.js, with a focus on architecture, testing and observability. I also build small independent products to explore product engineering and AI-assisted development.
+</p>
 
-Senior Software Engineer in Munich. I build frontend-focused, full-stack products with React, TypeScript and Next.js, with a focus on architecture, performance, testing and observability.
-
-**[Portfolio](https://buraktomruk.com)** · **[Resume (PDF)](https://buraktomruk.com/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/burak-tomruk-845848138/)** · **[Product showcase](https://github.com/buraktomruk/product-showcase)**
+<p>
+  <a href="https://buraktomruk.com"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://buraktomruk.com/resume.pdf"><b>Resume (PDF)</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/burak-tomruk-845848138/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/buraktomruk/product-showcase"><b>Product showcase</b></a>
+</p>
 
 ---
 
-## About
+## Independent products
 
-I am a Senior Software Engineer at SES Satellites, where I build and evolve a connected TV application with React, TypeScript and HbbTV. The application contributed to roughly 30% higher engagement. I mentor developers, shape reusable frontend architecture and improve delivery pipelines.
+Each product has a live demo and a written case study that covers architecture, engineering decisions, testing and deployment. The case studies also separate what is complete from what is planned.
 
-Before that I built enterprise web platforms at Valtech and Siemens, and a React Native banking app at Commencis.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/buraktomruk/product-showcase/blob/main/products/magnetmiles.md"><img src="assets/magnetmiles-board.jpg" alt="MagnetMiles board with sample cities"></a>
+      <h3>MagnetMiles</h3>
+      <p>Turns visited cities into a fridge board, a world map and a shareable travel recap.</p>
+      <p><b>Public web MVP</b> · <a href="https://travelfridge.netlify.app/">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/buraktomruk/product-showcase/blob/main/products/subtrackerrr.md"><img src="assets/subtracker-landing.jpg" alt="SubTracker landing page with a renewal timeline"></a>
+      <h3>SubTracker</h3>
+      <p>Shows what renews next and what subscriptions cost in total. Bank exports are analysed on the device.</p>
+      <p><b>Private beta</b> · <a href="https://subtrackerrr.netlify.app/">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/buraktomruk/product-showcase/blob/main/products/fitvalue.md"><img src="assets/fitvalue-landing.jpg" alt="FitValue landing page with cost per gym visit"></a>
+      <h3>FitValue</h3>
+      <p>Works out the cost of each gym visit and whether the membership is still worth keeping.</p>
+      <p><b>Web MVP</b> · <a href="https://ritualgymtracker.netlify.app/">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/buraktomruk/product-showcase/blob/main/products/outthere.md"><img src="assets/outthere-planner.jpg" alt="OutThere planner for same-day trips"></a>
+      <h3>OutThere</h3>
+      <p>Recommends same-day trips that fit a time window, including the drive back and a safety reserve.</p>
+      <p><b>Pre-beta</b> · <a href="https://outthereee.netlify.app/">Live demo</a></p>
+    </td>
+  </tr>
+</table>
+
+ApplyTrackly, a local-first Chrome extension for job applications, is a private build with no public demo. Its [case study](https://github.com/buraktomruk/product-showcase/blob/main/products/applytrackly.md) is in the showcase.
+
+---
 
 ## Engineering expertise
 
 | Area | Technologies |
 | --- | --- |
-| Frontend | React, TypeScript, Next.js, Gatsby.js, Redux, Zustand, Tailwind CSS, Storybook |
+| Frontend | React, TypeScript, Next.js, Redux, Zustand, Tailwind CSS, Storybook |
 | Backend and data | Node.js, NestJS, Java, Spring, GraphQL, PostgreSQL, Elasticsearch |
-| Quality and observability | Jest, Playwright, Cypress, Sentry, SonarQube |
+| Testing and quality | Jest, Playwright, Cypress, Sentry, SonarQube |
 | Delivery | Docker, Azure DevOps, GitLab CI, Netlify |
 | AI-assisted development | Claude Code, Codex |
 
-## Featured personal products
-
-Independent products I build. Statuses are stated as they are, and none of them is presented as production-ready.
-
-| Product | What it does | Status | Live demo |
-| --- | --- | --- | --- |
-| MagnetMiles | Turns visited places into a visual travel collection and shareable recaps | Public web MVP | [travelfridge.netlify.app](https://travelfridge.netlify.app/) |
-| FitValue | Shows whether a gym membership is still worth its cost | Web MVP | [ritualgymtracker.netlify.app](https://ritualgymtracker.netlify.app/) |
-| SubTracker | Renewal calendar and spend insights for subscriptions | Private beta | [subtrackerrr.netlify.app](https://subtrackerrr.netlify.app/) |
-| OutThere | Time-aware day-trip recommendations | Pre-beta | [outthereee.netlify.app](https://outthereee.netlify.app/) |
-| ApplyTrackly | Local-first job application tracker for Chrome | Private build | No public demo |
-
-Case studies are in the [product showcase](https://github.com/buraktomruk/product-showcase).
-
 ## Selected public repositories
 
-- [portfolio](https://github.com/buraktomruk/portfolio): this website, built with React, Vite, Tailwind CSS and Netlify Functions, including a GitHub-powered activity section.
-- [react-initializer](https://github.com/buraktomruk/react-initializer): CLI that bootstraps React applications with Webpack 5, Babel 7 and Tailwind CSS, without create-react-app.
+- [portfolio](https://github.com/buraktomruk/portfolio): this website. React, Vite, Tailwind CSS and Netlify Functions, with a GitHub-powered activity section.
+- [react-initializer](https://github.com/buraktomruk/react-initializer): a CLI that sets up React applications with Webpack 5, Babel 7 and Tailwind CSS, without create-react-app.
 - [rgb-lidar-based-scene-flow](https://github.com/buraktomruk/rgb-lidar-based-scene-flow): research code for scene flow estimation that combines RGB point clouds with ResNet features.
-- [product-showcase](https://github.com/buraktomruk/product-showcase): case studies for the products above.
+- [product-showcase](https://github.com/buraktomruk/product-showcase): the case studies above.
 
-## Recent development
+## Experience
 
-The contribution graph on this profile shows my public activity. A live summary of contributions, featured repositories and recent public development is on [buraktomruk.com](https://buraktomruk.com).
-
-## Education and experience
-
-- **M.Sc. Computer Science**, Technical University of Munich (2019 to 2022)
-- **B.Sc. Computer Engineering**, Bogazici University, Istanbul (2013 to 2018)
-
-- **Senior Software Engineer**, SES Satellites, Munich (2023 to present)
+- **Senior Software Engineer**, SES Satellites, Munich (2023 to present). I build and evolve a connected TV application with React, TypeScript and HbbTV. The application contributed to roughly 30% higher engagement, as stated on my resume. I mentor developers and shape reusable frontend architecture.
 - **Software Engineer**, Valtech, Munich (2021 to 2022)
 - **Software Engineer**, Siemens, Munich (2020 to 2021)
 - **Software Engineer**, Commencis, Istanbul (2018 to 2019)
 
+## Education
+
+- **M.Sc. Computer Science**, Technical University of Munich (2019 to 2022)
+- **B.Sc. Computer Engineering**, Bogazici University, Istanbul (2013 to 2018)
+
 Languages: English (full professional proficiency), German (intermediate), Turkish (native).
 
-## Contact and collaboration
+---
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/burak-tomruk-845848138/) or through [buraktomruk.com](https://buraktomruk.com). I am happy to talk about frontend architecture, product engineering and AI-enabled products.
+Reach me on [LinkedIn](https://www.linkedin.com/in/burak-tomruk-845848138/) or through [buraktomruk.com](https://buraktomruk.com).
